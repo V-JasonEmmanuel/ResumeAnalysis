@@ -1,0 +1,16 @@
+numpy
+PyPDF2
+streamlit
+matplotlib
+networkx
+plotly
+kaleido
+sentence-transformers 
+neo4j 
+pyvis 
+python-dotenv 
+pandas 
+langchain
+langchain-community
+langchain-neo4j
+langchain-huggingface

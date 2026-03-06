@@ -1,0 +1,182 @@
+.detailed-analysis {
+    display: flex;
+    flex-direction: column;
+}
+
+.team-type-badge {
+    margin-left: auto;
+    background: var(--color-primary);
+    color: white;
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.analysis-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    overflow-y: auto;
+}
+
+.analysis-section.shape-badge-section {
+    grid-column: span 2;
+}
+
+.analysis-section.team-composition {
+    grid-column: span 2;
+}
+
+.analysis-section h4 {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: var(--spacing-xs);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.section-icon {
+    font-size: 1.1rem;
+}
+
+.analysis-section p,
+.analysis-section li {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-primary);
+    line-height: 1.5;
+}
+
+.analysis-section ul {
+    padding-left: var(--spacing-lg);
+}
+
+.analysis-section li {
+    margin-bottom: 4px;
+}
+
+.teammate-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.teammate-pill {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--color-border);
+    padding: 4px 10px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.tm-name {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.tm-role {
+    font-size: 9px;
+    color: var(--color-text-muted);
+}
+
+.tm-shape {
+    font-size: 9px;
+    color: #818cf8;
+    font-weight: 600;
+}
+
+.tm-spec {
+    font-size: 8px;
+    color: var(--color-text-muted);
+    font-style: italic;
+}
+
+/* Shape badge row */
+.shape-badge-section {
+    padding-bottom: var(--spacing-xs) !important;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.shape-badge-row {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+.shape-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: linear-gradient(135deg, rgba(99,102,241,0.15), rgba(139,92,246,0.15));
+    border: 1px solid rgba(99,102,241,0.3);
+    padding: 3px 12px;
+    border-radius: 14px;
+    font-weight: 700;
+    font-size: var(--font-size-sm);
+    color: #a5b4fc;
+}
+
+.shape-icon {
+    font-size: 14px;
+}
+
+.confidence-tag {
+    font-size: 11px;
+    color: #10b981;
+    background: rgba(16,185,129,0.1);
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.specialization-tag {
+    display: inline-block;
+    margin-top: 4px;
+    font-size: 10px;
+    color: var(--color-text-muted);
+    background: rgba(255,255,255,0.04);
+    padding: 2px 8px;
+    border-radius: 8px;
+    border: 1px solid var(--color-border);
+}
+
+/* Missing skills */
+.missing-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.missing-chip {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 12px;
+    background: rgba(239,68,68,0.1);
+    color: #f87171;
+    border: 1px solid rgba(239,68,68,0.2);
+}
+
+/* Skill highlights */
+.highlight-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.highlight-chip {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 12px;
+    background: rgba(16,185,129,0.1);
+    color: #34d399;
+    border: 1px solid rgba(16,185,129,0.2);
+}
